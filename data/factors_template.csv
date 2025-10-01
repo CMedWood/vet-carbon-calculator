@@ -1,0 +1,2 @@
+category,key,name,unit,factor,source,version
+electricity,QLD,QLD grid,kgCO2e/kWh,0.79,NGA2024,2024
